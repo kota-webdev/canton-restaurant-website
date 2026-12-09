@@ -2,6 +2,9 @@
 
 ## Final Project Website | Canton Chinese Restaurant
 
-### Kota Gonzalez
+### Kota Gonzalez | 12/09/2026
 
-I am building a website for Canton Chinese Restaurant. I plan to use HTML, Bootstrap, and CSS.
+Site: https://github.com/kota-webdev/canton-restaurant-website/settings/pages
+
+A website for Canton Chinese Restaurant. The technologies used are HTML, Bootstrap, and CSS.
+Key features: Responsive design, mobile menu, card items, images of food items, food menu categories.
