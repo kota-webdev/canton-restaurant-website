@@ -1,6 +1,9 @@
+html, body {
+    overflow-x: hidden;
+}
+
 body {
     background-color: #e7e1c8;
-    overflow-x: hidden;
 }
 
 /* Main Navigation CSS */
@@ -13,12 +16,12 @@ body {
 }
 
 .navbar-brand {
-    font-family: "Marcellus SC", serif;
-    font-weight: 500;
+    font-family: "Squada One", sans-serif;
+    font-weight: 600;
     font-style: normal;
 }
 
-.navbar-brand:hover {
+.navbar-brand:hover, .navbar-brand:focus {
     color: #FFFFFF;
 }
 
@@ -28,20 +31,26 @@ body {
     border-radius: 8px;
 }
 
-.nav-link:hover {
+.nav-link:hover, .nav-link:focus {
     background-color: #620707;
     color: #FFFFFF;
+}
+
+.nav-link:focus {
+    outline: 2px solid #FFFFFF;
+    box-shadow: 0 0 0 2px #FFFFFF;
 }
 
 /* Main CSS */
 p {
     font-size: 1.1rem;
-    font-family: "Noto Serif", serif;
+    font-family: "Jost", sans-serif;
     font-optical-sizing: auto;
     font-weight: 200;
     font-style: normal;
 }
 
+/* Hero Content */
 .hero-homepage, .hero-contactpage {
     justify-content: center;
     align-items: center;
@@ -75,12 +84,15 @@ p {
     left: 0;
     top: 0;
     object-fit: cover;
-    object-position: center;
     z-index: 1;
 }
 
 .hero-homepage img {
     object-position: 80% center;
+}
+
+.hero-contactpage img {
+    object-position: 35% center;
 }
 
 .hero-overlay {
@@ -95,7 +107,7 @@ p {
 
 h1 {
     font-size: 3.6rem;
-    font-family: "Marcellus SC", serif;
+    font-family: "Squada One", sans-serif;
     font-weight: 600;
     font-style: normal;
     margin-top: 88px;
@@ -111,7 +123,7 @@ h1 {
 
 h3 {
     font-size: 1.5rem;
-    font-family: "Marcellus SC", serif;
+    font-family: "Squada One", sans-serif;
     font-weight: 400;
     font-style: normal;
 }
@@ -121,19 +133,27 @@ h2, h4 {
     margin-left: 88px;
     width: 100%;
     font-size: 1.8rem;
-    font-family: "Marcellus SC", serif;
-    font-weight: 400;
+    font-family: "Squada One", sans-serif;
+    font-weight: 500;
     font-style: normal;
 }
 
+
+/* Menu Items Content */
 .cards-container {
     display: flex;
     justify-content: center;
+    align-items: stretch;
+    max-width: 1200px;
+    margin: 56px auto 0;
+    padding: 0 24px;
     margin-top: 56px;
     gap: 24px;
 }
 
 .card {
+    display: flex;
+    flex-direction: column;
     text-align: center;
     width: 456px;
 }
@@ -145,6 +165,9 @@ h2, h4 {
 }
 
 .card-body {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
     background-color: #ecd9ad;
 }
 
@@ -154,6 +177,8 @@ h2, h4 {
     text-align: center;
 }
 
+
+/* Hours & Location Content */
 .canton-hours-and-location {
     width: 100%;
     margin-bottom: 64px;
@@ -167,6 +192,11 @@ h2, h4 {
     box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.4);
 }
 
+.location p, .location-and-contact p {
+    text-align: center;
+}
+
+
 .hours-location-container {
     display: flex;
     flex-direction: row;
@@ -177,13 +207,15 @@ h2, h4 {
     gap: 164px;
 }
 
+.location-and-contact h2 {
+    margin-bottom: 32px;
+}
+
 .hours {
     margin-top: 24px;
     margin-bottom: 24px;
     padding: 20px;
     border-radius: 16px;
-    background-color: #ecd9ad;
-    box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
 }
 
 .hours ul {
@@ -195,9 +227,9 @@ h2, h4 {
 .hours li {
     margin-bottom: 8px;
     padding: 8px;
-    font-family: "Noto Serif", serif;
+    font-family: "Jost", sans-serif;
     font-optical-sizing: auto;
-    font-weight: 500;
+    font-weight: 400;
     font-style: normal;
 }
 
@@ -215,6 +247,8 @@ span.divider {
     margin-bottom: 156px;
 }
 
+
+/* Menu page */
 .menu-categories {
     display: flex;
     flex-direction: row;
@@ -235,6 +269,19 @@ span.divider {
     text-decoration: underline;
 }
 
+.menu-categories a:focus {
+    color: #910a09;
+    outline: none;
+}
+
+.menu-categories a:focus-visible {
+    color: #910a09;
+    outline: 2px solid #910a09;
+    outline-offset: 4px;
+    border-radius: 4px;
+}
+
+/* About page */
 .about-restaurant {
     max-width: 1200px;
     margin: 0 auto 56px;
@@ -299,13 +346,20 @@ span.divider {
     text-decoration: underline;
 }
 
+.btn-tertiary:focus {
+    color: #000000;
+    border: 2px solid #000000;
+    outline: none;
+}
+
 .btn-primary {
     padding: 13px;
     align-self: center;
     width: max-content;
-    font-weight: 600;
     font-size: 1rem;
-    font-family: "Noto Serif", serif;
+    font-family: "Jost", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
     font-style: normal;
     background-color: #ecd9ad;
     color: #000000;
@@ -318,11 +372,21 @@ span.divider {
     color: #ffffff;
 }
 
+.btn-primary:focus {
+    color: #FFFFFF;
+    background-color: #910a09;
+    border: 2px solid #FFFFFF;
+    box-shadow: 0 0 0 2px #FFFFFF;
+    outline: none;
+}
+
 .btn-secondary {
+    margin-top: auto;
+    align-self: center;
     background-color: #796242;
     color: #ffffff;
     border: none;
-    font-family: "Noto Serif", serif;
+    font-family: "Jost", sans-serif;
     font-optical-sizing: auto;
     font-weight: 200;
     font-style: normal;
@@ -334,6 +398,15 @@ span.divider {
     border: none;
 }
 
+.btn-secondary:focus {
+    background-color: #644d2e;
+    color: #FFFFFF;
+    border: 2px solid #FFFFFF;
+    box-shadow: 0 0 0 2px #FFFFFF;
+    outline: none;
+}
+
+/* Contact page */
 #restaurant-contact-info {
     display: flex;
     flex-direction: row;
@@ -375,46 +448,69 @@ span.divider {
 
 /* Footer CSS */
 .footer {
-    background-color: #910a09;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    padding: 40px;
+    padding: 20px 0;
+    background-color: #910a09;
 }
 
-.footer-navigation {
+.footer ul, .footer-links {
     display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-    text-align: center;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+    text-decoration: none;
+    padding: 0;
+    margin: 0;
+    gap: 12px;
+}
+
+.footer a:not(:has(img)) {
+    color:#ffffff;
+    text-decoration: none;
+    padding: 8px;
+    border-radius: 8px;
+    display: inline-block;
+}
+
+.footer a:not(:has(img)):hover {
+    background-color: #620707;
+    color:#FFFFFF;
+}
+
+.social-icons img {
+    margin-bottom: 16px;
 }
 
 /* Mobile View */
 @media (max-width: 768px) {
+    /* Hero Content */
     .hero-homepage, .hero-contactpage {
         height: 80vh;
     }
 
     .hero-homepage img {
-        object-position: 55% center;
+        object-position: 51% center;
     }
 
-    .cards-container {
-        flex-direction: column;
-        align-items: center;
+    .hero-contactpage img {
+        object-position: 49% center;
     }
 
-    .hours-location-container {
-        flex-direction: column;
-        align-items: center;
-        gap: 72px;
-        margin-bottom: 88px;
+    h1 {
+        font-size: 2.5rem;
     }
-    
-    .card {
-        text-align: center;
-        width: 456px;
+
+    .navbar-brand a, h2, h3, h4 {
+        font-size: 1.4rem;
+    }
+
+    /* Menu Items Content */
+    #most-popular h2, #appetizers h2, #lunch-specials h2, #lunch-combos h2, #soups h2 {
+        margin-left: 32px;
     }
 
     .menu-categories {
@@ -424,13 +520,61 @@ span.divider {
         align-items: center;
         text-decoration: none;
         color: #000000;
+        padding: 0 16px;
     }
 
+    .cards-container {
+        flex-direction: column;
+        align-items: center;
+        padding: 0 16px;
+        gap: 32px;
+    }
+
+    .card {
+        text-align: center;
+        width: 100%;
+        max-width: 456px;
+    }
+
+    .card-body {
+        padding: 24px 16px;
+    }
+
+    /* Hours & Location */
+    .hours-location-container {
+        justify-content: center;
+        flex-direction: column;
+        align-items: center;
+        gap: 72px;
+        padding: 0 16px;
+        margin-bottom: 88px;
+        box-sizing: border-box;
+    }
+
+    .canton-hours-and-location h4, .most-popular h2 {
+        margin-left: 32px;
+    }
+
+    .location img {
+        margin: 0 auto 16px;
+    }
+
+    .location p {
+        text-align: center;
+    }
+
+    .location-and-contact h2 {
+        margin-left: 0;
+        margin-bottom: 32px;
+    }
+
+    /* About page */
     .about-restaurant {
         flex-direction: column;
         justify-content: center;
         align-items: center;
         gap: 48px;
+        padding: 0 16px;
     }
 
     .restaurant-history {
@@ -450,13 +594,12 @@ span.divider {
 
     .restaurant-history img {
         width: 100%;
-        align-items: center;
     }
 
     .restaurant-history p {
         text-align: left;
-        padding: 24px;
-        margin: 56px;
+        padding: 0 24px;
+        margin: 56px 0;
     }
 
     #restaurant-contact-info {
@@ -464,11 +607,23 @@ span.divider {
         align-items: center;
         text-align: center;
         gap: 48px;
+        padding: 0 16px;
         margin-bottom: 64px;
+        box-sizing: border-box;
+    }
+
+    #map-of-location {
+        padding: 0 16px;
+        box-sizing: border-box;
     }
 
     #map-of-location iframe {
         width: 100%;
         height: 350px;
+    }
+
+    .footer-navigation {
+        flex-direction: column;
+        gap: 8px;
     }
 }
